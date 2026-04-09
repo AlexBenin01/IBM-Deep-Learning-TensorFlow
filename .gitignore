@@ -1,0 +1,27 @@
+# Python e Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Dataset e modelli pesanti (GitHub ha un limite di 100MB per file)
+*.csv
+*.dat
+*.out
+*.zip
+*.tar.gz
+*.h5
+*.hdf5
+*.pb
+*.tfrecord
+*.ckpt
+*.ckpt.*
+
+# File di sistema
+.DS_Store
+Thumbs.db

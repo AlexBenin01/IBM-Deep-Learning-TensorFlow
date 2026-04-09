@@ -20,6 +20,7 @@ This repository contains my personal notes and completed lab assignments divided
 * `04_Generative_Models_GANs_Autoencoders/`: Generating new data and dimensionality reduction.
 * `05_Custom_Training_Loops_Optimization/`: Fine-tuning operations with custom callbacks and GradientTape.
 * `06_Reinforcement_Learning_DQNs/`: Deep Q-Networks and reinforcement learning concepts.
+* `07_Final_project`
 
 ## 🚀 How to Run
 To run these notebooks locally, it is recommended to create a virtual environment and install the required packages:
@@ -27,9 +28,7 @@ To run these notebooks locally, it is recommended to create a virtual environmen
 ```bash
 git clone https://github.com/YOUR_USERNAME/IBM-Deep-Learning-TensorFlow.git
 cd IBM-Deep-Learning-TensorFlow
-pip install -r requirements.txt
 jupyter notebook
 ```
 
-## 📜 Certificate
-You can view my verified Coursera completion certificate [here](#) *(Replace the '#' with your certificate URL)*.
+
